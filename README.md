@@ -29,6 +29,7 @@ An independent research prototype studying how orthographic normalization and te
 | Project | What I built | Links |
 | --- | --- | --- |
 | **ToolBase.uz** | A multilingual web platform for everyday document, text, image, and other digital utilities, with a reusable UI and localization architecture. | [Website](https://toolbase.uz) · [Public frontend](https://github.com/alproger/toolbaseuz) |
+| **WebUstoz.uz** | An educational classroom-management platform for assignments, homework submissions and digital classroom workflows. | [Website](https://webustoz.uz) |
 | **GameBase.uz** | A multilingual HTML5 game portal, with a Python-based static-site build pipeline and structured game content. | [Website](https://gamebase.uz) |
 | **Alproger.uz** | My personal portfolio and project hub. | [Website](https://alproger.uz) |
 
@@ -49,6 +50,8 @@ An independent research prototype studying how orthographic normalization and te
 - **Research interests:** information retrieval, low-resource NLP, time-aware evidence retrieval, trustworthy AI
 
 ## Education & collaboration
+
+I hold a bachelor's degree in Computer Engineering from the Fergana Branch of Tashkent University of Information Technologies (TUIT).
 
 I am interested in graduate study and research collaboration in computer science and applied AI, especially projects connecting rigorous evaluation with practical software engineering. I also teach programming through hands-on projects.
 
