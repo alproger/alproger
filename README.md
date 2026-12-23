@@ -1,12 +1,10 @@
 # Yakhyokhon Kodirov
 
-**Software Engineer · Python Backend Developer · Independent NLP Research**
+**Software Engineer | Python Backend Developer | Independent NLP Researcher**
 
-Fergana, Uzbekistan
+Fergana, Uzbekistan · [Portfolio](https://alproger.uz) · [ORCID](https://orcid.org/0009-0003-5930-8827) · [Email](mailto:developerkadirov@gmail.com) · [Telegram](https://t.me/kodirovdev)
 
-[Portfolio](https://alproger.uz) · [ORCID](https://orcid.org/0009-0003-5930-8827) · [Email](mailto:developerkadirov@gmail.com) · [Telegram](https://t.me/kodirovdev)
-
-I build practical software at the intersection of backend engineering, education, and language technology. I work as a software engineer at the Presidential School in Fergana and teach programming. My current research interests include information retrieval for low-resource languages, temporal validity of evidence, and reliable AI systems.
+I am a software engineer at the Presidential School in Fergana and a programming instructor, with a bachelor's degree in Computer Engineering from the Fergana Branch of Tashkent University of Information Technologies (TUIT). I build web applications and backend systems, and explore how information retrieval and reliable AI can serve low-resource languages.
 
 ## Research
 
@@ -14,46 +12,51 @@ I build practical software at the intersection of backend engineering, education
 
 **Cross-script and time-aware retrieval of Uzbek regulatory evidence**
 
-An independent research prototype studying how orthographic normalization and temporal constraints affect the retrieval of relevant Uzbek-language evidence.
+An independent research prototype investigating how script normalization and temporal constraints affect evidence retrieval in Uzbek.
 
-- Compares lexical baselines across Latin and Cyrillic variants and time-aware metadata filters.
-- Includes reproducible evaluation commands, automated tests, source-linked examples, and an explicit abstention mechanism.
-- Documents research limitations, question-group diagnostics, and an adversarial development suite awaiting independent review.
+[![Python test workflow](https://github.com/alproger/ScriptTime-UZ/actions/workflows/tests.yml/badge.svg)](https://github.com/alproger/ScriptTime-UZ/actions/workflows/tests.yml)
 
-[Source code and methodology](https://github.com/alproger/ScriptTime-UZ) · [Research design](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/CHALLENGE_SUITE_DATA_CARD.md) · [ORCID](https://orcid.org/0009-0003-5930-8827)
+- **Research question:** How can a retrieval system find relevant evidence across Latin and Cyrillic scripts while respecting publication and legal validity dates?
+- **Methods:** BM25, normalized BM25, character-trigram retrieval, and temporal metadata filtering; explicit distinctions between published documents and operative rules.
+- **Evaluation:** Reproducible experiments, automated software tests, paired question-group diagnostics, and rule-based abstention checks.
+- **Research integrity:** The current adversarial development suite is author-prepared and awaits independent review. It is not a validated independent benchmark; the work is not peer-reviewed.
 
-*Early-stage research; not peer-reviewed or a validated benchmark. I aim to strengthen it through independent annotation and rigorous evaluation.*
+[Repository & reproduction instructions](https://github.com/alproger/ScriptTime-UZ) · [Experiment design](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/CHALLENGE_SUITE_DATA_CARD.md) · [Temporal intent design](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/TEMPORAL_INTENT_DESIGN.md)
 
 ## Selected products
 
-| Project | What I built | Links |
+| Product | Engineering focus | Explore |
 | --- | --- | --- |
-| **ToolBase.uz** | A multilingual web platform for everyday document, text, image, and other digital utilities, with a reusable UI and localization architecture. | [Website](https://toolbase.uz) · [Public frontend](https://github.com/alproger/toolbaseuz) |
-| **WebUstoz.uz** | An educational classroom-management platform for assignments, homework submissions and digital classroom workflows. | [Website](https://webustoz.uz) |
-| **GameBase.uz** | A multilingual HTML5 game portal, with a Python-based static-site build pipeline and structured game content. | [Website](https://gamebase.uz) |
-| **Alproger.uz** | My personal portfolio and project hub. | [Website](https://alproger.uz) |
+| **ToolBase.uz** | Multilingual document, image and text processing platform; Django-based product architecture and reusable web interfaces. | [Website](https://toolbase.uz) · [Earlier public frontend](https://github.com/alproger/toolbaseuz) |
+| **WebUstoz.uz** | Educational platform for digital classroom workflows, assignments and homework submissions. | [Website](https://webustoz.uz) |
+| **GameBase.uz** | Multilingual HTML5 game portal with a Python static-site generator, structured game catalog and localization. | [Website](https://gamebase.uz) |
+| **Alproger.uz** | Personal portfolio and project hub. | [Website](https://alproger.uz) |
 
-## Additional open-source projects
+Production source code for some products is private. The public repositories and live project websites are the accessible portfolio materials.
 
-| Repository | Description |
+## Selected public engineering projects
+
+| Repository | What it demonstrates |
 | --- | --- |
-| [IELTS Writing Checker API](https://github.com/alproger/writing_checker_API) | FastAPI application offering AI-assisted Task 2 feedback, estimated band scores and a web interface. Scores are not official IELTS results. |
-| [Open Dataset API Platform](https://github.com/alproger/open_dataset_API_Platform) | A FastAPI and SQLAlchemy demonstration of searchable datasets, filtering, pagination, statistics, and protected write endpoints. |
-| [Text-to-Speech Telegram Bot](https://github.com/alproger/text-to-speech-telegram-bot) | An earlier Python project exploring text-to-speech through Telegram. |
+| [IELTS Writing Checker API](https://github.com/alproger/writing_checker_API) | Python/FastAPI, AI-assisted essay feedback, OpenAPI and Docker. Estimated scores are not official IELTS results. |
+| [Open Dataset API Platform](https://github.com/alproger/open_dataset_API_Platform) | FastAPI, SQLAlchemy, searchable data, pagination, protected write endpoints and API testing. |
+| [School Canteen Management System](https://github.com/alproger/school-canteen) | Flask and SQLite application for menus, structured feedback and administration. |
 
-## Engineering toolkit
+## Technical skills
 
-- **Languages:** Python, SQL, JavaScript, HTML, CSS
-- **Backend:** FastAPI, Flask, REST APIs, SQLAlchemy, Pydantic, Telegram Bot API
-- **Data:** SQLite, PostgreSQL
-- **Engineering:** Git, Docker, Linux, Nginx, Pytest, OpenAPI
-- **Research interests:** information retrieval, low-resource NLP, time-aware evidence retrieval, trustworthy AI
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, SQL, JavaScript, HTML, CSS |
+| Backend & APIs | Django, FastAPI, Flask, REST, SQLAlchemy, Pydantic, Telegram Bot API |
+| Data & infrastructure | PostgreSQL, SQLite, Redis, Celery, Docker, Linux, Nginx |
+| Engineering practice | Git, Pytest, OpenAPI, reproducible experiments and documentation |
 
-## Education & collaboration
+## Academic interests
 
-I hold a bachelor's degree in Computer Engineering from the Fergana Branch of Tashkent University of Information Technologies (TUIT).
+I am interested in graduate study and research collaboration in computer science and applied AI, particularly:
 
-I am interested in graduate study and research collaboration in computer science and applied AI, especially projects connecting rigorous evaluation with practical software engineering. I also teach programming through hands-on projects.
+- Information retrieval and natural language processing for low-resource languages
+- Time-aware, evidence-grounded retrieval
+- Reliable AI systems, abstention and rigorous evaluation
 
-For research inquiries and collaboration: [developerkadirov@gmail.com](mailto:developerkadirov@gmail.com).
-
+For academic inquiries or engineering collaboration: [developerkadirov@gmail.com](mailto:developerkadirov@gmail.com).
