@@ -1,35 +1,42 @@
 # Yakhyokhon Kodirov
 
-**Software engineer · Fergana, Uzbekistan**  
-[Portfolio](https://alproger.uz/) · [ORCID](https://orcid.org/0009-0003-5930-8827) · [Email](mailto:developerkadirov@gmail.com) · [Telegram](https://t.me/kodirovdev)
+**Software Engineer | Independent AI Research | Prospective MSc Student**
 
-I build Python web applications and teach programming at the Presidential School in Fergana. My independent research focuses on how search systems handle Uzbek text across writing systems and retrieve the right version of a document for a given date.
+Fergana, Uzbekistan · [Portfolio](https://alproger.uz/) · [ORCID](https://orcid.org/0009-0003-5930-8827) · [Email](mailto:developerkadirov@gmail.com)
 
-## [ScriptTime-UZ](https://github.com/alproger/ScriptTime-UZ) · Information retrieval
+I am a computer engineering graduate and software engineer at the Presidential School in Fergana. I build Python web applications and investigate how AI and retrieval systems can provide reliable answers in low-resource languages.
 
-A document can be published before it takes effect. If someone asks which rule applied on a particular day, can a search system find the right version even when the query and document use different scripts?
+## Research focus
 
-I compare BM25 and character trigrams across Uzbek Latin and Cyrillic text, with separate checks for publication and validity dates. In the [development experiments](https://github.com/alproger/ScriptTime-UZ/blob/main/results/ADVERSARIAL_DEVELOPMENT_REPORT_2026-10-29.md), date filtering prevented wrong-date top results, but the system still returned passages when the collection lacked sufficient evidence. My next question is when a retriever should abstain.
+- Low-resource NLP and cross-script retrieval for Uzbek.
+- Temporal information retrieval and evidence-grounded question answering.
+- Reliability, reproducibility and abstention when evidence is insufficient.
 
-The prototype uses 24 author-written question templates with 72 related variants in its challenge set. Independent review is pending.
+### [ScriptTime-UZ](https://github.com/alproger/ScriptTime-UZ) — current independent research
 
-[Run the experiment](https://github.com/alproger/ScriptTime-UZ#quick-start) · [Experiment design](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/CHALLENGE_SUITE_DATA_CARD.md)
+**Research question:** Can a retrieval system identify evidence that was valid at the requested date, even when the query and source use different Uzbek writing systems?
 
-## Web products
+- Implemented lexical baselines (BM25 and character trigrams), script normalization and separate publication/validity constraints.
+- Evaluated 24 author-prepared question templates with 72 related orthographic variants.
+- In the development challenge, normalized BM25 with temporal filtering reduced date-ineligible top results from 18/72 to 0/72, but still retrieved unsupported passages in 21/21 cases requiring abstention. This motivates further work on evidence sufficiency.
+- Early-stage research prototype, not a trained language model or independently validated benchmark.
 
-- **[ToolBase.uz](https://toolbase.uz/)** — Document, image and text tools. The [public frontend](https://github.com/alproger/toolbaseuz) includes an [Uzbek transliterator](https://github.com/alproger/toolbaseuz/blob/main/tools/lotin-krill/js/translit.js) that handles apostrophe variants, digraphs and case.
-- **[WebUstoz.uz](https://webustoz.uz/)** — A Django and PostgreSQL classroom platform for assigning work and collecting submissions.
-- **[GameBase.uz](https://gamebase.uz/)** — A multilingual HTML5 game catalog. I use Python and Jinja templates to generate localized pages from structured game data.
+[Reproduce the experiments](https://github.com/alproger/ScriptTime-UZ#quick-start) · [Experiment design](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/EXPERIMENT_DESIGN_FACTORS.md) · [Data card](https://github.com/alproger/ScriptTime-UZ/blob/main/docs/CHALLENGE_SUITE_DATA_CARD.md)
 
-## Public Python projects
+## Selected engineering projects
 
-| Project | What to explore |
+| Project | What I built / what to explore |
 | --- | --- |
-| [IELTS Writing Checker](https://github.com/alproger/writing_checker_API) | A FastAPI application that gives practice feedback on Task 2 essays. [Request validation](https://github.com/alproger/writing_checker_API/blob/main/app/main.py) · [Tests](https://github.com/alproger/writing_checker_API/blob/main/tests/test_app.py) |
-| [Open Dataset API](https://github.com/alproger/open_dataset_API_Platform) | A searchable country dataset with filtering, pagination and protected writes. [API examples](https://github.com/alproger/open_dataset_API_Platform/blob/main/docs/API_EXAMPLES.md) · [Tests](https://github.com/alproger/open_dataset_API_Platform/blob/main/tests/test_api.py) |
+| [ToolBase.uz](https://toolbase.uz/) · [Source](https://github.com/alproger/toolbaseuz) | Browser-based document, image and text utilities. The earlier public frontend includes [Uzbek transliteration rules](https://github.com/alproger/toolbaseuz/blob/main/tools/lotin-krill/js/translit.js) handling apostrophe variants, digraphs and case. |
+| [IELTS Writing Checker](https://github.com/alproger/writing_checker_API) | FastAPI / OpenAI-based essay practice feedback, with request validation and [API tests](https://github.com/alproger/writing_checker_API/blob/main/tests/test_app.py). Estimates are not official IELTS scores. |
+| [Open Dataset API](https://github.com/alproger/open_dataset_API_Platform) | Searchable country dataset REST API using FastAPI, SQLAlchemy, filtering, pagination, protected writes and [tests](https://github.com/alproger/open_dataset_API_Platform/blob/main/tests/test_api.py). |
+| [WebUstoz.uz](https://webustoz.uz/) | Django and PostgreSQL classroom platform for assigning work and collecting submissions. |
+| [GameBase.uz](https://gamebase.uz/) | Multilingual HTML5 game catalog, using Python and Jinja templates to generate localized pages from structured data. |
 
-## Background
+## Education and experience
 
-I hold a bachelor’s degree in Computer Engineering from the Fergana Branch of Tashkent University of Information Technologies. My engineering work spans Python, Django, FastAPI, SQLAlchemy, PostgreSQL, JavaScript, Docker and Linux.
+- **BSc, Computer Engineering**, Tashkent University of Information Technologies, Fergana Branch (2018–2022).
+- **Software Engineer**, Presidential School in Fergana; web applications, school workflows and programming instruction.
+- **Technical skills:** Python · Django · FastAPI · SQLAlchemy · PostgreSQL · JavaScript · Docker · Linux · Git
 
-I welcome [research collaboration](mailto:developerkadirov@gmail.com) on low-resource NLP, temporal retrieval and reliable evaluation.
+I am interested in graduate research and collaboration on reliable NLP, retrieval and AI systems. [Contact me](mailto:developerkadirov@gmail.com).
