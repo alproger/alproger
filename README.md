@@ -30,6 +30,7 @@ I am a computer engineering graduate and software engineer at the Presidential S
 | [ToolBase.uz](https://toolbase.uz/) · [Source](https://github.com/alproger/toolbaseuz) | Browser-based document, image and text utilities. The earlier public frontend includes [Uzbek transliteration rules](https://github.com/alproger/toolbaseuz/blob/main/tools/lotin-krill/js/translit.js) handling apostrophe variants, digraphs and case. |
 | [IELTS Writing Checker](https://github.com/alproger/writing_checker_API) | FastAPI / OpenAI-based essay practice feedback, with request validation and [API tests](https://github.com/alproger/writing_checker_API/blob/main/tests/test_app.py). Estimates are not official IELTS scores. |
 | [Open Dataset API](https://github.com/alproger/open_dataset_API_Platform) | Searchable country dataset REST API using FastAPI, SQLAlchemy, filtering, pagination, protected writes and [tests](https://github.com/alproger/open_dataset_API_Platform/blob/main/tests/test_api.py). |
+| [FerganaPS.uz](https://ferganaps.uz/) | Bilingual school website project for the Presidential School in Fergana, covering admissions, academic information, news and results (currently in public test mode). |
 | [WebUstoz.uz](https://webustoz.uz/) | Django and PostgreSQL classroom platform for assigning work and collecting submissions. |
 | [GameBase.uz](https://gamebase.uz/) | Multilingual HTML5 game catalog, using Python and Jinja templates to generate localized pages from structured data. |
 
